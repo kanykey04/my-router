@@ -1,0 +1,7 @@
+.product{
+    width: 150px;
+    height: 150px;
+    border: 2px solid blue;
+    border-radius: 12px;
+    text-align: center;
+}
